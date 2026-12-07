@@ -1,0 +1,11 @@
+# Raw Kaggle data (not redistributed; download from Kaggle)
+data/
+*.csv
+*.zip
+
+# Jupyter auto-save folders
+.ipynb_checkpoints/
+
+# Windows system files
+Thumbs.db
+desktop.ini
